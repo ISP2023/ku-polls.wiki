@@ -1,8 +1,9 @@
 ## Process
 
-The application will be implemented in 4 iterations. Each iteration has a duration of one week. 
+The application will be implemented in 4 iterations. Each iteration has a duration of one week starting on Monday and ending Saturday night. Sunday is for review. 
 
-At the start of each iteration, the project pland and project requirements are reviewed and updated as necessary, and an iteration plan is created.  A task board and issues are used to record and track work and defects.
+At the start of each iteration, the project plan and requirements are reviewed and updated, and an iteration plan is created in this wiki.
+A task board with tasks (as issues) are used to record work, track progress, and track defects.
 
 ## Timeline
 
@@ -39,8 +40,14 @@ At the start of each iteration, the project pland and project requirements are r
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     | Application displays a list of active polls and allows voting on each poll. |
+|     1     | UML class diagram of domain model added to the wiki. }
+|           | Application displays a list of active poll questions and allows voting on each poll. |
 |           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     2     | Navigation links allow access to any page without using browser "back" button. |
+|           | A user can view poll results without voting. |
+|     3     | Revised domain class model that includes User and Votes owned by a User is on the wiki. |
+|           | Authentication works and users are required to authenticate in order to vote. |
+|           | Unauthenticated visitors can view poll results but cannot vote or modify a poll. |
 
 ## Technology and Tools
 
