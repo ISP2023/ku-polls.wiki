@@ -1,4 +1,4 @@
-## Process
+## Development Process
 
 The application will be implemented in 4 iterations. Each iteration has a duration of one week starting on Monday and ending Saturday night. Sunday is for review. 
 
